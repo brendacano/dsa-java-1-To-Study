@@ -3,7 +3,7 @@
 It is highly recommended to use [issues](https://github.com/emory-courses/dsa-java/issues) to communicate with your instructors except for private matters.
 When you click the `[New issue]` button, you will see the following 4 templates:
 
-* Lecture
+* Lectureh
 * Quiz
 * Homework
 * Miscellaneous
